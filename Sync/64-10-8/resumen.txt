@@ -1,0 +1,34 @@
+================================================================================
+[INFO] RESUMEN DE ENTRENAMIENTO (SÍNCRONO)
+[INFO] ================================================================================
+[INFO]  • Tiempo total: 48.09 min
+[INFO]  • Tiempo promedio por ronda: 6.01 min
+[INFO] 
+ ACCURACY POR RONDA:
+[INFO]    Ronda  1:  0.50%
+[INFO]    Ronda  2: 38.56%
+[INFO]    Ronda  3: 48.03%
+[INFO]    Ronda  4: 50.80%
+[INFO]    Ronda  5: 52.85%
+[INFO]    Ronda  6: 53.42%
+[INFO]    Ronda  7: 53.89%
+[INFO]    Ronda  8: 54.42%
+[INFO] ================================================================================
+[INFO] 
+[Servidor] Entrenamiento completado. Generando reporte final en el dataset de prueba completo...
+
+[INFO] 
+================================================================================
+[INFO] GENERANDO REPORTE FINAL DE RENDIMIENTO EN EL DATASET DE PRUEBA COMPLETO
+[INFO] ================================================================================
+[INFO] Cargando validación Tiny ImageNet (val_annotations) desde /workspace/data/tiny-imagenet-200/val
+[INFO] RESULTADOS GLOBALES (CONSOLA):
+[INFO]   - Dataset: TinyImageNet-200
+[INFO]   - Imágenes Totales Probadas: 10000
+[INFO]   - Predicciones Correctas:  5442
+[INFO]   - Accuracy Final:       54.42%
+
+[INFO] Generando reporte por clase en: final_class_report.csv
+[INFO] Reporte por clase generado exitosamente.
+[INFO] ================================================================================
+[INFO] [Servidor] Entrenamiento completado y servidor cerrado.

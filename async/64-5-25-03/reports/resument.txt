@@ -1,0 +1,47 @@
+================================================================================
+[INFO] RESUMEN DE ENTRENAMIENTO FEDASYNC
+[INFO] ================================================================================
+[INFO]  TIEMPO DE ENTRENAMIENTO:
+[INFO]    Tiempo total: 14.65 minutos (879.19 segundos)
+[INFO]    Tiempo promedio por actualizacion: 5.99 segundos
+[INFO] 
+ ACTUALIZACIONES GLOBALES REALIZADAS: 25
+[INFO] 
+ ACCURACY POR ACTUALIZACION GLOBAL:
+[INFO]    Actualizacion  1:  0.56%
+[INFO]    Actualizacion  2:  1.09%
+[INFO]    Actualizacion  3:  0.62%
+[INFO]    Actualizacion  4:  1.22%
+[INFO]    Actualizacion  5:  0.54%
+[INFO]    Actualizacion  6:  1.14%
+[INFO]    Actualizacion  7:  2.15%
+[INFO]    Actualizacion  8:  5.66%
+[INFO]    Actualizacion  9: 14.52%
+[INFO]    Actualizacion 10: 24.68%
+[INFO]    Actualizacion 11: 32.83%
+[INFO]    Actualizacion 12: 33.89%
+[INFO]    Actualizacion 13: 38.42%
+[INFO]    Actualizacion 14: 42.38%
+[INFO]    Actualizacion 15: 43.86%
+[INFO]    Actualizacion 16: 45.92%
+[INFO]    Actualizacion 17: 46.58%
+[INFO]    Actualizacion 18: 46.97%
+[INFO]    Actualizacion 19: 48.09%
+[INFO]    Actualizacion 20: 48.67%
+[INFO]    Actualizacion 21: 49.31%
+[INFO]    Actualizacion 22: 50.15%
+[INFO]    Actualizacion 23: 49.99%
+[INFO]    Actualizacion 24: 50.87%
+[INFO]    Actualizacion 25: 51.32%
+[INFO] ================================================================================
+
+[INFO] 
+================================================================================
+[INFO] GENERANDO REPORTE FINAL DE RENDIMIENTO EN EL DATASET DE PRUEBA COMPLETO
+[INFO] ================================================================================
+[INFO] Cargando validación Tiny ImageNet (val_annotations) desde /workspace/data/tiny-imagenet-200/val
+[INFO] RESULTADOS GLOBALES (CONSOLA):
+[INFO]   - Dataset: TinyImageNet-200
+[INFO]   - Imágenes Totales Probadas: 10000
+[INFO]   - Predicciones Correctas:  5132
+[INFO]   - Accuracy Final:       51.32%

@@ -1,0 +1,28 @@
+================================================================================
+[INFO] RESUMEN DE ENTRENAMIENTO FEDBUFF
+[INFO] ================================================================================
+[INFO]  TIEMPO DE ENTRENAMIENTO:
+[INFO]    Tiempo total: 28.96 minutos (1737.49 segundos)
+[INFO]    Tiempo promedio por actualización (incl. eval): 11.78 segundos
+[INFO] 
+ ACTUALIZACIONES GLOBALES REALIZADAS: 9
+[INFO] 
+ ACCURACY POR ACTUALIZACIÓN GLOBAL:
+[INFO]    Actualización  1:  0.89%
+[INFO]    Actualización  2:  0.55%
+[INFO]    Actualización  3: 33.47%
+[INFO]    Actualización  4: 34.28%
+[INFO]    Actualización  5: 48.73%
+[INFO]    Actualización  6: 49.54%
+[INFO]    Actualización  7: 51.46%
+[INFO]    Actualización  8: 52.31%
+
+================================================================================
+[INFO] GENERANDO REPORTE FINAL DE RENDIMIENTO EN EL DATASET DE PRUEBA COMPLETO
+[INFO] ================================================================================
+[INFO] Cargando validación Tiny ImageNet (val_annotations) desde /workspace/data/tiny-imagenet-200/val
+[INFO] RESULTADOS GLOBALES (CONSOLA):
+[INFO]   - Dataset: TinyImageNet-200
+[INFO]   - Imágenes Totales Probadas: 10000
+[INFO]   - Predicciones Correctas:  5236
+[INFO]   - Accuracy Final:       52.36%

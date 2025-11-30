@@ -1,0 +1,53 @@
+================================================================================
+[INFO] RESUMEN DE ENTRENAMIENTO FEDASYNC
+[INFO] ================================================================================
+[INFO]  TIEMPO DE ENTRENAMIENTO:
+[INFO]    Tiempo total: 29.23 minutos (1754.03 segundos)
+[INFO]    Tiempo promedio por actualizacion: 7.70 segundos
+[INFO] 
+ ACTUALIZACIONES GLOBALES REALIZADAS: 25
+[INFO] 
+ ACCURACY POR ACTUALIZACION GLOBAL:
+[INFO]    Actualizacion  1:  6.70%
+[INFO]    Actualizacion  2:  2.60%
+[INFO]    Actualizacion  3:  4.86%
+[INFO]    Actualizacion  4:  1.69%
+[INFO]    Actualizacion  5:  4.15%
+[INFO]    Actualizacion  6:  6.17%
+[INFO]    Actualizacion  7:  9.70%
+[INFO]    Actualizacion  8: 41.19%
+[INFO]    Actualizacion  9:  6.41%
+[INFO]    Actualizacion 10: 15.69%
+[INFO]    Actualizacion 11:  4.09%
+[INFO]    Actualizacion 12: 12.45%
+[INFO]    Actualizacion 13:  7.96%
+[INFO]    Actualizacion 14: 16.41%
+[INFO]    Actualizacion 15: 44.29%
+[INFO]    Actualizacion 16:  5.69%
+[INFO]    Actualizacion 17: 10.78%
+[INFO]    Actualizacion 18: 12.29%
+[INFO]    Actualizacion 19: 44.26%
+[INFO]    Actualizacion 20: 11.41%
+[INFO]    Actualizacion 21: 20.97%
+[INFO]    Actualizacion 22:  6.58%
+[INFO]    Actualizacion 23: 18.44%
+[INFO]    Actualizacion 24: 14.07%
+[INFO]    Actualizacion 25: 24.19%
+[INFO] ================================================================================
+[INFO] 
+[Servidor] Entrenamiento completado. Generando reporte final...
+
+[INFO] 
+================================================================================
+[INFO] GENERANDO REPORTE FINAL DE RENDIMIENTO EN EL DATASET DE PRUEBA COMPLETO
+[INFO] ================================================================================
+[INFO] Cargando validación Tiny ImageNet (val_annotations) desde /workspace/data/tiny-imagenet-200/val
+[INFO] RESULTADOS GLOBALES (CONSOLA):
+[INFO]   - Dataset: TinyImageNet-200
+[INFO]   - Imágenes Totales Probadas: 10000
+[INFO]   - Predicciones Correctas:  2419
+[INFO]   - Accuracy Final:       24.19%
+
+[INFO] Generando reporte por clase en: final_class_report.csv
+[INFO] Reporte por clase generado exitosamente.
+[INFO] ================================================================================

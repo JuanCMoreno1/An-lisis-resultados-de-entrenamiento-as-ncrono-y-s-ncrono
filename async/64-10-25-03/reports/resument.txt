@@ -1,0 +1,57 @@
+[INFO] ======================================================================
+
+[INFO] [Cliente 3] Modelo actualizado recibido (contribucion #4).
+[INFO] [Cliente 3] Total de contribuciones: 4
+[INFO] [Cliente 2] Modelo actualizado recibido (contribucion #7).
+[INFO] [Cliente 2] Total de contribuciones: 7
+[INFO] [Servidor] Esperando a que terminen los tests de accuracy...
+[INFO] 
+================================================================================
+[INFO] RESUMEN DE ENTRENAMIENTO FEDASYNC
+[INFO] ================================================================================
+[INFO]  TIEMPO DE ENTRENAMIENTO:
+[INFO]    Tiempo total: 24.62 minutos (1477.35 segundos)
+[INFO]    Tiempo promedio por actualizacion: 8.35 segundos
+[INFO] 
+ ACTUALIZACIONES GLOBALES REALIZADAS: 25
+[INFO] 
+ ACCURACY POR ACTUALIZACION GLOBAL:
+[INFO]    Actualizacion  1:  0.50%
+[INFO]    Actualizacion  2:  0.66%
+[INFO]    Actualizacion  3:  0.50%
+[INFO]    Actualizacion  4:  0.59%
+[INFO]    Actualizacion  5:  1.69%
+[INFO]    Actualizacion  6:  0.50%
+[INFO]    Actualizacion  7:  0.72%
+[INFO]    Actualizacion  8:  3.22%
+[INFO]    Actualizacion  9: 10.04%
+[INFO]    Actualizacion 10: 21.93%
+[INFO]    Actualizacion 11: 32.22%
+[INFO]    Actualizacion 12: 40.04%
+[INFO]    Actualizacion 13: 43.34%
+[INFO]    Actualizacion 14: 46.23%
+[INFO]    Actualizacion 15: 48.08%
+[INFO]    Actualizacion 16: 49.46%
+[INFO]    Actualizacion 17: 50.32%
+[INFO]    Actualizacion 18: 50.80%
+[INFO]    Actualizacion 19: 51.15%
+[INFO]    Actualizacion 20: 51.84%
+[INFO]    Actualizacion 21: 51.68%
+[INFO]    Actualizacion 22: 51.76%
+[INFO]    Actualizacion 23: 52.31%
+[INFO]    Actualizacion 24: 53.43%
+[INFO]    Actualizacion 25: 53.14%
+[INFO] ================================================================================
+[INFO] 
+[Servidor] Entrenamiento completado. Generando reporte final...
+
+[INFO] 
+================================================================================
+[INFO] GENERANDO REPORTE FINAL DE RENDIMIENTO EN EL DATASET DE PRUEBA COMPLETO
+[INFO] ================================================================================
+[INFO] Cargando validación Tiny ImageNet (val_annotations) desde /workspace/data/tiny-imagenet-200/val
+[INFO] RESULTADOS GLOBALES (CONSOLA):
+[INFO]   - Dataset: TinyImageNet-200
+[INFO]   - Imágenes Totales Probadas: 10000
+[INFO]   - Predicciones Correctas:  5314
+[INFO]   - Accuracy Final:       53.14%
